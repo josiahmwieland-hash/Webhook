@@ -1,0 +1,18 @@
+{
+  "name": "webhook-receiver",
+  "version": "1.0.0",
+  "description": "Official webhook receiver for logging server commands (emergency response)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:dev": "nodemon server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "express": "^4.18.2",
+    "morgan": "^1.10.0"
+  }
+}
